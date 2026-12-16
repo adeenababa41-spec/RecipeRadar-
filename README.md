@@ -57,3 +57,5 @@ Recipes are saved in `recipes.json` as a JSON object. Each recipe name maps to a
 ## License
 
 No license has been specified. Add a license before allowing others to reuse or distribute this project.
+The GitHub Repository is:
+https://github.com/alina7860-coder/recipe_radar1.git
